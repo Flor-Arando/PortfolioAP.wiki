@@ -5,3 +5,4 @@
 1. datos db
 1. lista skill separacion y mobile
 1. icono usuario posicion
+1. ordenar educacion
