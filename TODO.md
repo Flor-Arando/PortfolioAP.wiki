@@ -6,3 +6,4 @@
 1. lista skill separacion y mobile
 1. icono usuario posicion
 1. ordenar educacion
+1. ordenar proyecto
