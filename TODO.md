@@ -10,6 +10,6 @@
 ***
 
 ## YA HECHO
-jwt
-ordenar educacion
-ordenar proyecto
+* jwt
+* ordenar educacion
+* ordenar proyecto
